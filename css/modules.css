@@ -1,0 +1,173 @@
+/* =========================================================
+   FASTMARK MODULES — Answer Key Editor · Exam Library · Dashboard
+   ========================================================= */
+
+/* ---------- Answer Key Editor ---------- */
+.part-section {
+  margin-bottom: 24px;
+}
+.part-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--border);
+}
+.part-header h3 {
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.part-header h3 .part-icon {
+  width: 28px; height: 28px;
+  display: grid; place-items: center;
+  border-radius: 8px;
+  background: var(--brand-soft);
+  color: var(--brand);
+  font-size: 14px;
+}
+.part-toolbar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.part-toolbar .setall-group,
+.part-toolbar .count-group {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+}
+.part-toolbar .setall-group input { width: 78px; text-align: right; }
+.part-toolbar .count-input { width: 66px; text-align: right; }
+
+.answer-table th, .answer-table td { vertical-align: middle; }
+.answer-table td.num { text-align: right; font-variant-numeric: tabular-nums; }
+.answer-table .q-num { font-weight: 700; }
+
+.answer-choices { display: flex; align-items: center; gap: 5px; }
+.choice-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 32px; height: 32px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 120ms;
+  position: relative;
+}
+.choice-btn:hover { border-color: var(--border-strong); color: var(--text); }
+.choice-btn.active {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+  box-shadow: 0 2px 6px color-mix(in srgb, var(--brand) 40%, transparent);
+}
+.choice-btn.small { width: 26px; height: 26px; font-size: 11px; border-radius: 5px; }
+.choice-btn.tb-D.active { background: var(--success); border-color: var(--success); }
+.choice-btn.tb-S.active { background: var(--danger); border-color: var(--danger); }
+
+.point-input {
+  width: 78px !important;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Part II sub-answers */
+.tb-subs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+.tb-sub {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  padding: 4px 6px;
+  background: var(--bg-hover);
+  border-radius: 6px;
+}
+.tb-sub .sub-label {
+  font-weight: 700;
+  font-size: 11.5px;
+  color: var(--text-secondary);
+  width: 16px;
+  text-align: center;
+}
+
+/* Part II scoring grid */
+.scoring-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  padding: 12px;
+  background: var(--bg-hover);
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+.scoring-item { display: flex; flex-direction: column; gap: 4px; }
+.scoring-item label {
+  font-size: 11px;
+  color: var(--text-secondary);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.scoring-item input { text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) {
+  .scoring-grid { grid-template-columns: repeat(2, 1fr); }
+  .tb-subs { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Total summary card */
+.total-card {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding: 18px;
+  background: linear-gradient(135deg, var(--brand-soft) 0%, var(--bg-elevated) 80%);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-top: 20px;
+}
+.total-card .tot-item { text-align: center; }
+.total-card .tot-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+}
+.total-card .tot-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--brand);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+}
+.total-card .tot-sub {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+.total-card .tot-item.grand {
+  border-left: 1px solid var(--border);
+  padding-left: 12px;
+}
+.total-card .tot-item.grand .tot-value { font-size: 28px; }
+@media (max-width: 720px) {
+  .total-card { grid-template-columns: repeat(2, 1fr); }
+  .total-card .tot-item.grand { border-left: none; padding-left: 0; }
+}
+
