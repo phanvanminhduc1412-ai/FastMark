@@ -40,3 +40,57 @@
 }
 .hx-score-max { font-size: 16px; color: var(--text-muted); font-weight: 600; }
 
+/* Statistics */
+.hist {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  height: 200px;
+  align-items: end;
+}
+.hist-col {
+  display: flex; flex-direction: column; align-items: center;
+  height: 100%; justify-content: flex-end; gap: 4px;
+}
+.hist-count { font-size: 12px; font-weight: 700; color: var(--text); }
+.hist-bar-wrap {
+  width: 100%; height: 100%; display: flex; align-items: flex-end;
+  background: var(--bg-hover); border-radius: 4px; overflow: hidden;
+}
+.hist-bar {
+  width: 100%; min-height: 4px;
+  background: linear-gradient(180deg, var(--brand), #7c3aed);
+  transition: height 400ms;
+  border-radius: 4px 4px 0 0;
+}
+.hist-label { font-size: 11px; color: var(--text-muted); font-weight: 600; }
+
+.q-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+  gap: 8px;
+}
+.q-stat {
+  padding: 8px 6px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-align: center;
+  background: var(--bg-elevated);
+}
+.q-stat.qs-hard { background: var(--danger-soft); border-color: var(--danger); }
+.q-stat.qs-easy { background: var(--success-soft); border-color: var(--success); }
+.qs-num { font-size: 11px; font-weight: 700; color: var(--text-secondary); margin-bottom: 4px; }
+.qs-bar { height: 5px; background: var(--border); border-radius: 3px; overflow: hidden; margin-bottom: 4px; }
+.qs-fill { height: 100%; background: var(--brand); transition: width 300ms; }
+.q-stat.qs-hard .qs-fill { background: var(--danger); }
+.q-stat.qs-easy .qs-fill { background: var(--success); }
+.qs-pct { font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+.qs-row {
+  display: flex; align-items: center; gap: 10px;
+  padding: 6px 0;
+}
+.qs-row-label { min-width: 60px; font-size: 12.5px; font-weight: 600; }
+.qs-row-bar { flex: 1; height: 6px; background: var(--border); border-radius: 3px; overflow: hidden; }
+.qs-row-pct { min-width: 100px; text-align: right; font-size: 12px; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+
