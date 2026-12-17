@@ -134,6 +134,32 @@
   margin-right: 3px;
 }
 
+/* App Check */
+.ac-list {
+  display: flex; flex-direction: column; gap: 6px;
+}
+.ac-item {
+  display: flex; align-items: center; gap: 12px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg-elevated);
+}
+.ac-icon {
+  width: 30px; height: 30px;
+  display: grid; place-items: center;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.ac-ok .ac-icon { background: var(--success-soft); color: var(--success); }
+.ac-warn .ac-icon { background: var(--warning-soft); color: var(--warning); }
+.ac-fail .ac-icon { background: var(--danger-soft); color: var(--danger); }
+.ac-info .ac-icon { background: var(--info-soft); color: var(--info); }
+.ac-name { font-weight: 600; font-size: 13.5px; }
+.ac-detail { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+
 /* Topbar search button */
 .topbar-search-btn {
   display: inline-flex; align-items: center; gap: 8px;
