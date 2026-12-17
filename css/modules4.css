@@ -37,3 +37,9 @@
 }
 .dup-actions { display: flex; gap: 6px; }
 
+.regrade-info {
+  padding: 12px; background: var(--info-soft);
+  border-radius: 8px; font-size: 12.5px;
+  margin: 8px 0; line-height: 1.6;
+}
+.regrade-info strong { color: var(--info); }
