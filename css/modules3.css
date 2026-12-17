@@ -1,0 +1,27 @@
+/* =========================================================
+   FASTMARK PHASE 4 — Batch + History + Classes + Stats + Settings
+   ========================================================= */
+
+/* Batch */
+.batch-list-head {
+  display: flex; align-items: center; gap: 12px;
+  padding: 8px 0; margin-bottom: 8px;
+  font-size: 13px;
+}
+.batch-progress { display: flex; flex-direction: column; gap: 8px; }
+.bp-top { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; }
+.bp-bar { height: 10px; background: var(--border); border-radius: 6px; overflow: hidden; }
+.bp-fill { height: 100%; background: linear-gradient(90deg, var(--brand), #10b981); transition: width 300ms; }
+.bp-stats { display: flex; gap: 12px; font-size: 12px; color: var(--text-secondary); }
+
+.batch-toolbar {
+  display: flex; gap: 8px; align-items: center;
+  margin-bottom: 12px; flex-wrap: wrap;
+}
+.batch-toolbar .input { flex: 1; min-width: 180px; }
+.batch-toolbar .select { min-width: 140px; }
+
+.row-dup td { background: var(--danger-soft) !important; }
+.hs-row { cursor: pointer; }
+.hs-row:hover td { background: var(--bg-hover); }
+
