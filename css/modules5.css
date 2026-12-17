@@ -160,6 +160,36 @@
 .ac-name { font-weight: 600; font-size: 13.5px; }
 .ac-detail { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
 
+/* Test Suite */
+.ts-summary {
+  display: flex; align-items: center; gap: 14px;
+  padding: 16px 20px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  background: var(--success-soft);
+  border: 1px solid var(--success);
+}
+.ts-summary.ts-fail { background: var(--danger-soft); border-color: var(--danger); }
+.ts-big { font-size: 32px; }
+.ts-title { font-size: 15px; font-weight: 700; }
+.ts-sub { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+.ts-list {
+  display: flex; flex-direction: column; gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+.ts-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: var(--bg-hover);
+}
+.ts-item.ts-pass { background: var(--success-soft); }
+.ts-item.ts-fail { background: var(--danger-soft); }
+.ts-icon { font-weight: 700; }
+.ts-name { flex: 1; }
+.ts-detail { color: var(--text-secondary); font-size: 11px; text-align: right; }
+
 /* Topbar search button */
 .topbar-search-btn {
   display: inline-flex; align-items: center; gap: 8px;
